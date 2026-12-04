@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T23:09:46.859395",
+  "updated": "2026-12-04T12:23:14.833480",
   "concerts": [
     {
       "title": "劉若英 台北演唱會 2026",
@@ -126,6 +126,15 @@
       "sold_out": false,
       "url": "https://www.tickettw.com/concert-ticket/1405",
       "platform": "TIXCRAFT"
+    },
+    {
+      "title": "IU李知恩 高雄演唱會 2027",
+      "date": "2027/02/13",
+      "venue": "高雄世運主場館",
+      "sale_date": "待公布",
+      "sold_out": false,
+      "url": "https://www.tickettw.com/concert-ticket/1425",
+      "platform": "tickettw"
     },
     {
       "title": "BIGBANG 高雄演唱會 2027",
