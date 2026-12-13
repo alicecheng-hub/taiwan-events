@@ -1,33 +1,6 @@
 {
-  "updated": "2026-12-12T13:14:05.292304",
+  "updated": "2026-12-13T11:05:59.791133",
   "concerts": [
-    {
-      "title": "Stray Kids 台北演唱會 2026",
-      "date": "2026/12/12",
-      "venue": "台北大巨蛋",
-      "sale_date": "待公布",
-      "sold_out": false,
-      "url": "https://www.tickettw.com/concert-ticket/1389",
-      "platform": "tickettw"
-    },
-    {
-      "title": "滅火器 高雄演唱會 2026",
-      "date": "2026/12/12",
-      "venue": "高雄巨蛋",
-      "sale_date": "2026/07/31 KKTIX",
-      "sold_out": false,
-      "url": "https://www.tickettw.com/concert-ticket/1403",
-      "platform": "KKTIX"
-    },
-    {
-      "title": "田馥甄 台北演唱會 2026",
-      "date": "2026/12/12",
-      "venue": "台北小巨蛋",
-      "sale_date": "2026/10/06",
-      "sold_out": false,
-      "url": "https://www.tickettw.com/concert-ticket/1414",
-      "platform": "tickettw"
-    },
     {
       "title": "TOP 高雄演唱會 2026",
       "date": "2026/12/19",
