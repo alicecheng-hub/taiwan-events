@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:07:24.798634",
+  "updated": "2026-12-21T03:30:05.401154",
   "concerts": [
     {
       "title": "米津玄師 台北演唱會 2026",
@@ -81,6 +81,15 @@
       "sold_out": false,
       "url": "https://www.tickettw.com/concert-ticket/1425",
       "platform": "tickettw"
+    },
+    {
+      "title": "5566 台北演唱會 2026",
+      "date": "2027/02/20",
+      "venue": "台北小巨蛋",
+      "sale_date": "2026/12/27 KKTIX",
+      "sold_out": false,
+      "url": "https://www.tickettw.com/concert-ticket/1426",
+      "platform": "KKTIX"
     },
     {
       "title": "BIGBANG 高雄演唱會 2027",
