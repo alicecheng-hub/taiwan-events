@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T05:31:16.548153",
+  "updated": "2026-12-30T04:29:29.935270",
   "concerts": [
     {
       "title": "BOYNEXTDOOR 台北演唱會 2026",
@@ -107,6 +107,15 @@
       "sale_date": "2026/11/21 TIXCRAFT",
       "sold_out": false,
       "url": "https://www.tickettw.com/concert-ticket/1420",
+      "platform": "TIXCRAFT"
+    },
+    {
+      "title": "IU李知恩 台北演唱會 2026",
+      "date": "2027/04/17",
+      "venue": "台北大巨蛋",
+      "sale_date": "2026/01/17 TIXCRAFT",
+      "sold_out": false,
+      "url": "https://www.tickettw.com/concert-ticket/1429",
       "platform": "TIXCRAFT"
     },
     {
